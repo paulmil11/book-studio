@@ -1,0 +1,17 @@
+# Reading order. The build uses these files, top to bottom.
+title-page.md
+copyright.md
+dedication.md
+contents.md
+introduction.md
+part-1.md
+part-1-quotes.md
+ch01-write-in-plain-files.md
+ch02-review-without-losing-your-voice.md
+part-2.md
+part-2-quotes.md
+ch03-one-source-two-editions.md
+ch04-check-before-you-ship.md
+acknowledgments.md
+about-the-author.md
+notes.md

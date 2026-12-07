@@ -1,0 +1,36 @@
+{
+ "chapter": "ch02-review-without-losing-your-voice.md",
+ "items": [
+  {
+   "id": "s-1ea3b6",
+   "kind": "suggestion",
+   "type": "proofread",
+   "author": "Claude",
+   "created": "2026-12-07T16:43:25+08:00",
+   "anchor": {
+    "quote": "recieve",
+    "prefix": "ion and none of the bad ones, and still ",
+    "suffix": " a book that sounds like you wrote it."
+   },
+   "text": "Typo.",
+   "status": "open",
+   "replies": [],
+   "replacement": "receive"
+  },
+  {
+   "id": "c-1cb6f3",
+   "kind": "comment",
+   "type": "comment",
+   "author": "Claude",
+   "created": "2026-12-07T16:43:26+08:00",
+   "anchor": {
+    "quote": "A good afternoon with the pile can clear a whole round of edits.",
+    "prefix": " skip, and move on with the arrow keys. ",
+    "suffix": ""
+   },
+   "text": "For a long book, is “a whole round” true? “Most of a round” might be safer. Reply here, or resolve it to keep the sentence.",
+   "status": "open",
+   "replies": []
+  }
+ ]
+}

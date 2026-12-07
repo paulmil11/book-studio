@@ -1,0 +1,28 @@
+%!
+% PDF/X-1a:2001 settings for Ghostscript, used by scripts/pdfx.sh.
+%
+% The interior prints in black ink only. pdfx.sh has Ghostscript turn every
+% color into plain gray, so text prints as 100% K and pictures as grayscale.
+% PDF/X-1a still requires an output intent naming a CMYK printing
+% condition. This one is SWOP (CGATS TR 001), with Ghostscript's own SWOP
+% profile embedded. It changes no colors, since nothing in the file is CMYK.
+
+[ /GTS_PDFXVersion (PDF/X-1a:2001)
+  /Trapped /False
+/DOCINFO pdfmark
+
+[/_objdef {icc_PDFX} /type /stream /OBJ pdfmark
+[{icc_PDFX} << /N 4 >> /PUT pdfmark
+[{icc_PDFX} PDFXProfile (r) file /PUT pdfmark
+
+[/_objdef {OutputIntent_PDFX} /type /dict /OBJ pdfmark
+[{OutputIntent_PDFX} <<
+  /Type /OutputIntent
+  /S /GTS_PDFX
+  /OutputCondition (Commercial and specialty printing)
+  /OutputConditionIdentifier (CGATS TR 001)
+  /RegistryName (http://www.color.org)
+  /Info (SWOP, Artifex CMYK SWOP Profile)
+  /DestOutputProfile {icc_PDFX}
+>> /PUT pdfmark
+[{Catalog} << /OutputIntents [ {OutputIntent_PDFX} ] >> /PUT pdfmark

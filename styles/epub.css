@@ -1,0 +1,63 @@
+/* Ebook styles. Body text is left to the reader's font settings.
+   The title font and case, chapter numbers, first lines and scene breaks
+   come from the design setting in book.yaml, which `make epub` turns into
+   build/design.css (loaded after this file). */
+
+body { margin: 0; widows: 2; orphans: 2; }
+p { margin: 0; text-indent: 1.2em; line-height: 1.5; }
+
+h1, h2, h3 { font-weight: 600; text-align: center;
+  text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.2; page-break-after: avoid; }
+h1, h2 { font-size: 1.6em; margin: 3em 0 2em; }
+h1 .num, h2 .num { display: block; font-size: 1.8em; margin-bottom: 0.4em; letter-spacing: 0; }
+h1.part { margin-top: 35%; }
+h3 { font-size: 1.05em; margin: 2em 0 1em; }
+/* Pandoc copies a heading's classes onto its <section>, so style the heading only */
+h1.hidden-title, h2.hidden-title, h3.hidden-title { display: none; }
+.chapter-subtitle p { text-align: center; text-indent: 0; text-transform: uppercase;
+  letter-spacing: 0.06em; font-size: 1.05em; margin: -1.2em 0 2.5em; }
+h1.part .num { font-size: 1em; letter-spacing: 0.12em; }
+
+/* No indent after headings, breaks, quotes, images and lists */
+h1 + p, h2 + p, h3 + p, div + p, blockquote + p, ul + p, p.first, section > p:first-of-type { text-indent: 0; }
+
+blockquote { margin: 1.5em 1.5em; }
+blockquote p { text-indent: 0; margin-bottom: 0.6em; }
+.quote-mark p { text-align: center; margin: 0 0 0.4em; }
+.quote-mark img { width: 2.2em; }
+.attribution p { text-align: right; text-transform: uppercase;
+  letter-spacing: 0.06em; margin-top: 0.4em; }
+.epigraph { margin: 2.5em 0; }
+
+.ornament p { text-align: center; text-indent: 0; margin: 1.5em 0; }
+.ornament img { width: 28%; }
+.space-break { height: 1.2em; }
+.center p { text-align: center; text-indent: 0; }
+
+p img { max-width: 100%; }
+p:has(> img:only-child) { text-align: center; text-indent: 0; margin: 1.2em 0; }
+
+ul { margin: 1em 0 1em 1.5em; padding: 0; }
+li { margin: 0.35em 0; }
+
+/* Front matter */
+h1.title-page { margin-top: 30%; font-size: 2.6em; }
+.subtitle p, .author p { text-align: center; text-indent: 0;
+  text-transform: uppercase; letter-spacing: 0.08em; }
+.subtitle p { font-size: 1.1em; margin-bottom: 3em; }
+.author p { font-size: 1.3em; margin-bottom: 4em; }
+.publisher-logo p { text-align: center; text-indent: 0; }
+.publisher-logo img { width: 30%; }
+.copyright p { text-indent: 0; font-size: 0.85em; margin-bottom: 0.7em; }
+.dedication p { text-align: center; text-indent: 0; font-style: italic; margin-top: 35%; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { margin: 0.5em 0; }
+.toc li ul { margin-left: 1.5em; }
+.toc a { text-decoration: none; }
+
+/* Notes */
+.chapter-footnote { margin-top: 2.5em; padding-top: 0.6em; border-top: 1px solid #999; font-size: 0.85em; }
+.chapter-footnote p { text-indent: 0; }
+a.noteref { text-decoration: none; }
+.endnote p { text-indent: 0; font-size: 0.9em; margin-bottom: 0.5em; }
+.endnote a.backlink { text-decoration: none; }

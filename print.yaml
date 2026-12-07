@@ -1,0 +1,43 @@
+# Print interior settings, used by `make pdf` together with book.yaml.
+# The words come from manuscript/ exactly as for the ebook. This file only
+# says how pictures and sections are laid out on the printed page.
+
+print:
+  # Pictures. The key is the image the manuscript uses (the ebook version).
+  #   file:      a 300 dpi grayscale version in images/print/
+  #   width:     printed width; height follows the picture
+  #   placement: "facing" puts a full-page version on the left-hand page
+  #              opposite the start of its chapter. Otherwise the picture
+  #              sits where it is in the text.
+  images:
+    images/desk.jpg:
+      file: images/print/desk.png
+      width: 3.75in
+    images/ornament.jpg:
+      file: images/print/ornament.png
+      width: 1.43in
+
+  # Sections. The key is the heading's id (its title in lowercase, with
+  # hyphens). Defaults: numbered chapters start on the next page, everything
+  # else starts on a right-hand page; pages show the book title on the left
+  # and the section title on the right.
+  #   start:  "next" or "right"
+  #   heads:  "book-and-section" (default), "section" (section title on both
+  #           sides) or "none" (no running heads and no page numbers)
+  #   opener: "main" (default: title a third of the way down) or "back"
+  #           (smaller title near the top, for the pages at the back)
+  #   title-y: for "back" openers, where the title's baseline sits, in
+  #           points from the top of the page (default 104pt)
+  sections:
+    introduction: {heads: section}
+    acknowledgments: {heads: none, opener: back, title-y: 117.5pt}
+    about-the-author: {heads: none, opener: back, title-y: 104pt}
+    notes: {heads: section, opener: back, title-y: 78.5pt}
+
+  # Production check (scripts/check_layout.py).
+  # `adjust` sets a paragraph, found by its opening words, a hair tighter
+  # or looser (tighten, tighter, loosen, looser) so a line moves.
+  # `ignore` lists problems marked fine as they are. `check_layout.py fix`
+  # and `ignore` write both; this part of the file is theirs.
+  adjust: []
+  ignore: []

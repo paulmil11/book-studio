@@ -1,0 +1,38 @@
+title: A Sample Book
+subtitle: Made with Book Studio
+creator:
+  - role: author
+    text: Your Name
+publisher: Your Press
+rights: Copyright © 2026 Your Name. All rights reserved.
+lang: en-US
+date: "2026-12-07"
+description: >-
+  A short sample book that shows how Book Studio writes, reviews, designs and
+  builds a book. Replace it with your own.
+
+# How the book looks. The ebook, the print book and Book Studio (Design)
+# all follow this; change it there or here (scripts/design.py explains each).
+#   title-font:     a font family in fonts/ (Cormorant, Newsreader, Noto Serif)
+#   title-case:     capitals | small-caps | as-written (titles are typed in
+#                   Chicago title case; this only changes how they are drawn)
+#   chapter-number: numeral "1" | word "One" | chapter-numeral "Chapter 1" |
+#                   chapter-word "Chapter One"
+#   first-line:     plain | small-caps (the first line of each chapter) | drop-cap
+#   scene-break:    ornament (images/ornament.jpg) | asterisks (* * *) | space (a blank line)
+#   body-font:      the print body font (Newsreader, Noto Serif); the ebook
+#                   leaves body text to the reader
+#   trim:           the print page size: 5x8 | 5.25x8 | 5.5x8.5 | 6x9
+design:
+  title-font: Cormorant
+  title-case: capitals
+  chapter-number: numeral
+  first-line: plain
+  scene-break: ornament
+  body-font: Newsreader
+  trim: 5x8
+
+# Ebook picture sizes, as a share of the screen width. Pictures not listed
+# here fill the width. Print sizes and full-page pictures are in print.yaml.
+ebook-images:
+  images/desk.jpg: 75%
